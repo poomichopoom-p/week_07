@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="self-center items-center justify-center flex-col flex">
+    <h1>cookie clicker</h1>
+    <button id="cookieClick" onclick="hit()">
+
+      <img 
+      src="https://i.pinimg.com/474x/0a/bd/95/0abd955e787cbfab0c5303dc7b12fc95.jpg"
+      alt="Cookie"
+      />
+
+    </button>
+
+    <p id="score">0</p>
+    <p>Auto per second: <span id="autoRate">0</span></p>
+
+    <button id="auto" onclick="autoHit()">Auto hit (100 cookie)</button>
+    <button class="earn" onclick="plus()">Farm</button>
+
+    <script src="cookie.js"></script>
+  </body>
+</html>

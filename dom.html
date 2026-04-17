@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="ta">senior TA</h1>
+    <!-- nav -->
+    <p class="btf">p kan</p>
+    <!-- nav -->
+    <button onclick="changeName()">Hit me</button>
+    <script>
+      function changeName() {
+        const c = document.getElementsByClassName("BTF");
+        c.style.color = "red";
+        c.style.background = "black"
+      }
+
+      const position = document.getElementsByClassName("ta");
+      console.dir(position);
+      const name = document.getElementsByClassName("btf");
+      console.dir(name);
+      //   position[0].style.color = "green";
+      //   position[0].style.background = "blue";
+    </script>
+  </body>
+</html>
